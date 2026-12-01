@@ -1,7 +1,0 @@
-streamlit>=1.50,<2
-pandas>=2.1
-numpy>=1.26
-scipy>=1.11
-scikit-learn>=1.4
-plotly>=5.20
-openpyxl>=3.1
